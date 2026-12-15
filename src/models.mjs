@@ -4,7 +4,7 @@ const options = (model, device, progress_callback) => ({
   revision: model.revision, device, dtype: settings.dtype, progress_callback,
 });
 
-export function createSpecialists({ device = "wasm", onProgress, onError, cacheDir } = {}) {
+export function createSpecialists({ device = "wasm", onProgress, onError, cacheDir, wasmPaths } = {}) {
   let encoder;
   let reranker;
   let library;
@@ -13,6 +13,7 @@ export function createSpecialists({ device = "wasm", onProgress, onError, cacheD
       modules.env.allowLocalModels = false;
       modules.env.backends.onnx.wasm.numThreads = 1;
       if (cacheDir) modules.env.cacheDir = cacheDir;
+      if (wasmPaths) modules.env.backends.onnx.wasm.wasmPaths = wasmPaths;
       return modules;
     }).catch((error) => {
       library = undefined;
