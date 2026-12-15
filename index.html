@@ -16,8 +16,8 @@
   </header>
   <main class="shell">
     <div class="intro">
-      <h1>Source routing</h1>
-      <p>See which of 26 research sources best fits your question.</p>
+      <h1>Research a question</h1>
+      <p>Look up a worldwide earthquake maximum by UTC date or a DOI by exact title. You can also rank 26 sources for any question.</p>
     </div>
     <div class="grid">
       <section class="panel">
@@ -26,6 +26,11 @@
           <label for="question">Research question</label>
           <textarea id="question" rows="4" maxlength="4096" required placeholder="What was the strongest earthquake worldwide on February 27, 2010 UTC?"></textarea>
           <button class="sample" type="button" id="sample">Use the earthquake example</button>
+          <button class="sample" type="button" id="paper">Use a paper title</button>
+          <p class="muted">Research reranks sources locally, then sends the date or title to up to two public catalogs. Models download on first use.</p>
+          <button id="research" class="primary" type="submit">Research question</button>
+          <details>
+          <summary>Rank sources only</summary>
           <label for="mode">Routing method</label>
           <select id="mode"></select>
           <p id="mode-help" class="muted"></p>
@@ -35,15 +40,17 @@
             <p id="rewrite-help" class="muted">Paste the executive model’s output for the same question.</p>
           </div>
           <button id="submit" class="primary" type="submit">Rank sources</button>
+          </details>
           <p id="status" role="status" aria-live="polite"></p>
         </form>
       </section>
       <section class="panel">
         <div class="result-heading">
-          <h2>Routing result</h2>
+          <h2>Result</h2>
           <button id="download" class="secondary" type="button" hidden>Download JSON</button>
         </div>
         <p id="summary">The ranking and machine-readable decision will appear here.</p>
+        <div id="evidence"></div>
         <ol id="ranking"></ol>
         <details id="details" hidden>
           <summary>Decision record</summary>

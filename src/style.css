@@ -45,3 +45,7 @@ details { font-size: .86rem; margin-top: 12px; }
 summary { cursor: pointer; }
 pre { max-height: 340px; overflow: auto; padding: 12px; border-radius: 7px; background: #eff5f0; }
 @media (max-width: 740px) { .grid { grid-template-columns: 1fr; } }
+#evidence a { color: var(--green); overflow-wrap: anywhere; }
+#evidence p { margin: 5px 0; }
+#summary { font-size: 1rem; color: var(--ink); }
+.sample { margin-bottom: 10px; }

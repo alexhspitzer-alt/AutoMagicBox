@@ -1,4 +1,6 @@
 import "./style.css";
+import { research } from "./research.mjs";
+let activeQuestion;
 import { MODES } from "./routing.mjs";
 
 const el = (id) => document.getElementById(id);
@@ -11,7 +13,7 @@ const lexical = () => mode.value === "A0" || mode.value === "A";
 function updateHelp() {
   const needsDescription = ["A", "C", "F"].includes(mode.value);
   el("rewrite").hidden = !needsDescription;
-  el("description").required = needsDescription;
+  el("description").required = false;
   el("rewrite-label").textContent = mode.value === "A" ? "Source suggestion" : "Evidence description";
   el("mode-help").textContent = lexical()
     ? "Uses the catalog’s keyword lists. No model download."
@@ -24,6 +26,42 @@ el("sample").addEventListener("click", () => {
   el("question").value = "What was the strongest earthquake worldwide on February 27, 2010 UTC?";
   el("question").focus();
 });
+
+el("paper").addEventListener("click", () => {
+  el("question").value = "Find the DOI for the paper titled Deep Residual Learning for Image Recognition";
+});
+
+function displayResearch(run) {
+  lastRecord = run;
+  const { result } = run;
+  const messages = {
+    unsupported: "Use the format of either example, or try Rank sources only.",
+    conflict: "Multiple records tied. Review the catalog before picking one.",
+    insufficient_evidence: "No matching record found. Check the title or UTC date.",
+    tool_failed: "The catalog lookup failed. Try again.",
+  };
+  el("summary").textContent = run.answer ?? messages[result.reason] ?? "Check the lookup details.";
+  const evidence = el("evidence");
+  for (const item of result.evidence) {
+    const link = document.createElement("a");
+    link.href = item.record;
+    link.textContent = "Open supporting record";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    evidence.append(link);
+  }
+  for (const attempt of run.attempts) {
+    const row = document.createElement("p");
+    const link = document.createElement("a");
+    link.href = attempt.query;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = attempt.source + " · " + attempt.outcome;
+    row.append(link);
+    evidence.append(row);
+  }
+  el("record").textContent = JSON.stringify(run, null, 2);
+}
 
 function showResult(record, modelError) {
   lastRecord = record;
@@ -53,29 +91,41 @@ function showResult(record, modelError) {
   el("details").hidden = false;
 }
 
-worker.addEventListener("message", ({ data }) => {
+worker.addEventListener("message", async ({ data }) => {
   if (data.type === "progress") {
     el("status").textContent = data.text;
     return;
   }
-  el("submit").disabled = false;
-  if (data.type === "result") {
-    showResult(data.record, data.modelError);
-    el("status").textContent = "Finished in " + data.record.ms.local + " ms";
-  } else {
-    el("status").textContent = data.text;
-    el("summary").textContent = "The routing run failed.";
+  try {
+    if (data.type !== "result") throw new Error(data.text);
+    const { record } = data;
+    if (activeQuestion && record.status !== "error") {
+      const run = await research(activeQuestion, record, fetch, text => { el("status").textContent = text; });
+      showResult(record);
+      displayResearch(run);
+    } else {
+      showResult(record, data.modelError);
+    }
+    el("status").textContent = "Source ranking took " + record.ms.local + " ms";
+  } catch (error) {
+    el("status").textContent = error.message;
+    el("summary").textContent = "The run failed.";
+  } finally {
+    for (const field of form.elements) field.disabled = false;
+    activeQuestion = undefined;
   }
 });
 
 worker.addEventListener("error", (error) => {
-  el("submit").disabled = true;
+  for (const field of form.elements) field.disabled = true;
   el("status").textContent = error.message || "The worker stopped. Reload the page to start it again.";
 });
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
-  el("submit").disabled = true;
+  for (const field of form.elements) field.disabled = true;
+  activeQuestion = event.submitter === el("research") ? el("question").value : undefined;
+  el("evidence").replaceChildren();
   lastRecord = undefined;
   el("ranking").replaceChildren();
   el("record").textContent = "";
@@ -85,7 +135,7 @@ form.addEventListener("submit", (event) => {
   el("status").textContent = "Working…";
   worker.postMessage({
     question: el("question").value,
-    mode: mode.value,
+    mode: activeQuestion ? "E" : mode.value,
     description: el("description").value,
   });
 });
@@ -96,7 +146,7 @@ el("download").addEventListener("click", () => {
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = url;
-  link.download = "auto-magic-box-" + lastRecord.run_id + ".json";
+  link.download = "auto-magic-box-" + (lastRecord.run_id ?? lastRecord.route.run_id) + ".json";
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });

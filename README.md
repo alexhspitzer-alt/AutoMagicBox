@@ -36,7 +36,7 @@ The benchmark writes one validated record per case and method to stdout and prin
 
 Supply the executive text for A, C and F in the browser or via `--description` on the CLI. Mode A reproduces the keyword stage with observation-time tie abstention. B through F return raw rankings and an uncalibrated abstention when their scoring succeeds. A0 and A report a unique keyword match as a diagnostic selection. Every method runs in observation mode.
 
-The starter implements routing and local experiments. Tool execution, the executive loop, and queue integration are specified in the design documents. Source descriptions summarize Laborer Box capabilities. Profiles should be rechecked against each adapter when dispatch is implemented.
+Use **Research question** for worldwide daily earthquake maxima in UTC or DOI lookup by exact title. Choose either example and edit its date or title. This runs method E, tries up to two compatible sources in ranked order and sends the requested date to USGS or the title to Crossref, DataCite or Europe PMC. The JSON download contains the question, ranking, attempts, evidence snapshot and a validated box.result.v1 result. DOI matches are display drafts. Queue integration and the executive loop are future work. Source descriptions summarize Laborer Box capabilities. Profiles should be rechecked against each adapter when dispatch is implemented.
 
 ## First benchmark
 
