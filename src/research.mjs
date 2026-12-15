@@ -5,7 +5,7 @@ import { sha256 } from "./routing.mjs";
 const validator = new Ajv();
 validator.addFormat("date-time", value => Number.isFinite(Date.parse(value)) &&
   new Date(value).toISOString() === value);
-const valid = validator.compile(schema);
+export const valid = validator.compile(schema);
 
 export function parseRequest(question) {
   const text = question.trim().replace(/[?!.]$/, "").trim();

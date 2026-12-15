@@ -1,6 +1,14 @@
 import "./style.css";
-import { research } from "./research.mjs";
+import { generalResearch } from "./general.mjs";
+import { research, parseRequest } from "./research.mjs";
 let activeQuestion;
+let pending;
+function ask(data) {
+  return new Promise((resolve, reject) => {
+    pending = { resolve, reject };
+    worker.postMessage(data);
+  });
+}
 import { MODES } from "./routing.mjs";
 
 const el = (id) => document.getElementById(id);
@@ -42,16 +50,34 @@ function displayResearch(run) {
   };
   el("summary").textContent = run.answer ?? messages[result.reason] ?? "Check the lookup details.";
   const evidence = el("evidence");
+  if (Array.isArray(run.snapshot) && result.contract === "draft.v1") {
+    el("summary").textContent = run.answer ? "Draft · " + run.answer : "The search found insufficient evidence.";
+    for (const passage of run.snapshot) {
+      const details = document.createElement("details");
+      const title = document.createElement("summary");
+      title.textContent = passage.title;
+      const excerpt = document.createElement("p");
+      excerpt.textContent = passage.text;
+      details.append(title, excerpt);
+      evidence.append(details);
+    }
+  }
   for (const item of result.evidence) {
     const link = document.createElement("a");
     link.href = item.record;
-    link.textContent = "Open supporting record";
+    link.textContent = "Open " + item.source + " record ↗";
+    link.style.display = "block";
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     evidence.append(link);
   }
   for (const attempt of run.attempts) {
     const row = document.createElement("p");
+    if (attempt.terms !== undefined) {
+      row.textContent = attempt.source + " · " + attempt.terms + " · " + attempt.outcome;
+      evidence.append(row);
+      continue;
+    }
     const link = document.createElement("a");
     link.href = attempt.query;
     link.target = "_blank";
@@ -96,11 +122,21 @@ worker.addEventListener("message", async ({ data }) => {
     el("status").textContent = data.text;
     return;
   }
+  if (pending) {
+    const request = pending;
+    pending = undefined;
+    if (data.type === "reply") request.resolve(data.value);
+    else request.reject(new Error(data.text));
+    return;
+  }
   try {
     if (data.type !== "result") throw new Error(data.text);
     const { record } = data;
     if (activeQuestion && record.status !== "error") {
-      const run = await research(activeQuestion, record, fetch, text => { el("status").textContent = text; });
+      const report = text => { el("status").textContent = text; };
+      const run = parseRequest(activeQuestion)
+        ? await research(activeQuestion, record, fetch, report)
+        : await generalResearch(activeQuestion, record, ask, report);
       showResult(record);
       displayResearch(run);
     } else {

@@ -11,7 +11,11 @@ npm ci
 npm run dev
 ```
 
-Open the URL Vite prints. Start with **Keywords on the question** for an offline scoring run. **Embeddings on the question** downloads the pinned encoder on first use. The reranking methods also load the pinned pair scorer. The browser runs both models in a separate worker using WASM. Questions stay in the browser during scoring.
+Open the URL Vite prints. Start with **Keywords on the question** for an offline scoring run. **Embeddings on the question** downloads the pinned encoder on first use. The reranking methods also load the pinned pair scorer. The browser runs both models in a separate worker using WASM. Ranking runs locally. Research sends generated terms to public source APIs.
+
+## General questions
+
+For questions beyond the two structured lookups, Qwen2.5 0.5B Instruct generates queries locally. The browser tries the first two ranked adapters and uses Wikipedia as a general fallback. The source adapters come from Magic Laborer Box. The pair scorer ranks candidate passages, then Qwen drafts an answer with the two highest ranked passages in context. Inspect the excerpts and search terms before relying on the draft. The first general run downloads about 500 MiB of additional model data, subject to browser cache limits.
 
 ## Run the command-line benchmark
 

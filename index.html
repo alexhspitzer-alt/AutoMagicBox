@@ -17,7 +17,7 @@
   <main class="shell">
     <div class="intro">
       <h1>Research a question</h1>
-      <p>Look up a worldwide earthquake maximum by UTC date or a DOI by exact title. You can also rank 26 sources for any question.</p>
+      <p>Ask a question and inspect the searches, excerpts and answer.</p>
     </div>
     <div class="grid">
       <section class="panel">
@@ -27,7 +27,7 @@
           <textarea id="question" rows="4" maxlength="4096" required placeholder="What was the strongest earthquake worldwide on February 27, 2010 UTC?"></textarea>
           <button class="sample" type="button" id="sample">Use the earthquake example</button>
           <button class="sample" type="button" id="paper">Use a paper title</button>
-          <p class="muted">Research reranks sources locally, then sends the date or title to up to two public catalogs. Models download on first use.</p>
+          <p class="muted">Search terms go to public sources. General questions use a local Qwen model with a first download of about 500 MiB plus ranking models.</p>
           <button id="research" class="primary" type="submit">Research question</button>
           <details>
           <summary>Rank sources only</summary>
