@@ -1,0 +1,1678 @@
+[
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-001",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "5a626135dc77ac119171156e3c6f44a01aa3e54cfdb91be73e56532c60b0e4d2",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-001",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-002",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "f30ef4faafef09e72e9efd09dda337c5ddfab9375bca53e865566a5ca74c08b2",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-002",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-003",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "bc52ab2d11fc0469ab4d579e5485d4879c1b436d5796a0bb5b661ffd7e7583f3",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-003",
+    "ranking": [
+      {
+        "source_id": "wiktionary",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "wiktionary",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-004",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "39491f7536042b88beef409e575ef7b14cac90bdb75997b2389b82254933d588",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-004",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-005",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "bb668eac957b03b93afbf1c27ab627d00feac6bd5cb02af55913e793787e67c3",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-005",
+    "ranking": [
+      {
+        "source_id": "wikibooks",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "wikibooks",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-006",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "a8c982a056de1e0715f0cba0068412523ebdea289e70ba7963946c3585929d4c",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-006",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-007",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "ae1d7eda68a3c8f70b3185b645ebde2eac61db62dd7b654d56db892fb1fc19b9",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-007",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-008",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "dc820d6b8e7752d0fb65540d8241f5332a2e1c39ef6780afad935b3ea3669865",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-008",
+    "ranking": [
+      {
+        "source_id": "wikisource",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "wikisource",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-009",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "c5b1e89cf6d71c793286ccb886a222f5c49ab5fe66decb74a4173e4d89d7df2c",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-009",
+    "ranking": [
+      {
+        "source_id": "wikivoyage",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "wikivoyage",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-010",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "872da78a2715522e9bc12fa9f5a45e9cefb847677230999752a8863a29c157c9",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-010",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-011",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "8a0390134d99665dd97e6734e0063e666f6be6ad6ee37f168eebf1890558942c",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-011",
+    "ranking": [
+      {
+        "source_id": "commons",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "commons",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-012",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "ca555613fc50d8e82272fc8b229f1d3f9fb72fa8759908d8450c3742deac5697",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-012",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-013",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "80825409fd93fd38d61354e2dc2ec4a3ff8afdc68ef08bf8cfcb8dc7b214bfeb",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-013",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-014",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "9235b20974ea155280d7539e571b81b49a4a4f16724102648219fb8c8291ac3d",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-014",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-015",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "29678667efa4567bc7b71216c8db0d583f66c408cbd28fc180cfdec169b243cd",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-015",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-016",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "fd1327f553c5ae19ce6c230c08249b7451f1388cdc66157c0986d82c2b5e40da",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-016",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-017",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "1c5b7fa92e16840912b78de7bcc83c6d4381f3d6104c3b30bb8521c37fa0729b",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-017",
+    "ranking": [
+      {
+        "source_id": "pubmed",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "pubmed",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-018",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "9085c4584a86fb12ba62934b494a1e7e25fb290b68c76957bb6a768d2ffd9937",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-018",
+    "ranking": [
+      {
+        "source_id": "pubmed",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "pubmed",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-019",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "d52c2262933de6b75b1067961332db426014dcb2351ba15d753d6ceef19f2926",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-019",
+    "ranking": [
+      {
+        "source_id": "arxiv",
+        "keywords": 2,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "arxiv",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-020",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "451a54d5d583c818c76ab6bd7fcb6bdee0aa4ad3f2c8ecc06ea3167823fb18bc",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-020",
+    "ranking": [
+      {
+        "source_id": "arxiv",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "arxiv",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-021",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "0264548ce0b442c98f430cf23d96f481fbb2201d05621b03990094ecb96e26f4",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-021",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-022",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "5689ac9fb24714960feb8de2e854f53238507df13ce10797767d4a45299a3309",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-022",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-023",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "5ae91b75c7e9b75bbc023a3d65908c653bb76c610cd926d885ac4a9c9b2dc56a",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-023",
+    "ranking": [
+      {
+        "source_id": "datacite",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "datacite",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-024",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "4802162412004922d1cd57c0f3c1612c5ea3fdbf90b801186d34c807e1f68cfa",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-024",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-025",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "5a685c6e8ad81fafda8400ee1e368c34cdf9933c00848d8fc963f9f4621c477d",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-025",
+    "ranking": [
+      {
+        "source_id": "dblp",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "dblp",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-026",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "f49f10f4bd11c3535089061c82caf901d4ef3af8e8ef4fab6d342af117b0079f",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-026",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-027",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "a79c872b401a1a7ddb6b71bf9e41a98369232922ba68516696f9faac1cca1ecc",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-027",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-028",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "06d62d811295b83ddb335d64b7084ce177729eb7966dde4054e0cfa2c80526ae",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-028",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-029",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "b7cadcb04816a5b2520dd6f09a0dc83908cc7133530cf7d551c64c2ff496fee7",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-029",
+    "ranking": [
+      {
+        "source_id": "gutendex",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "gutendex",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-030",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "8c9d38b8dfc05cfcc8c03c42df01c3e7b3317ae43d91b000ad76950149ac9a12",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-030",
+    "ranking": [
+      {
+        "source_id": "gutendex",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "gutendex",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-031",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "366d467323a5536a6d2056f1c344ee8d194add64208cec27ceeb7f1fd9fd0962",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-031",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-032",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "aca1b34387531c621a4b5d83355ecbffa409a3612662b50fc2092b8260bfc92e",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-032",
+    "ranking": [
+      {
+        "source_id": "openlibrary",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "openlibrary",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-033",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "6e515778baf4de0a4a5b34c1c5f8e5e085957c7f3657be1e31be2ad369dbe6a2",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-033",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-034",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "310317fc525c573d650c48fcf4b86f236c104d29e28a27d6c3d2322281ea35a5",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-034",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-035",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "ebf2b9d8d894ded56d43c92881df3e6cac92906a6edfecc1004294f9d331fd4c",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-035",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-036",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "63729189eabdc101319ff2647b6cd0344d781cda80d47e35130c02c19d4b3233",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-036",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-037",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "d28cafea294f4754122b50ca22d50ba8da1a69d03a9b6dd2d6967bd0e5dfbebf",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-037",
+    "ranking": [
+      {
+        "source_id": "bls",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "bls",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-038",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "2723631c70b4b06266f84bf24296f2145838ca07d4433c25b2351fb82539bed3",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-038",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-039",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "5b8279ad3dba5c7e8c804f71099dd9f63e62ba0bbabbc8c2a4ea227fdaa049c6",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-039",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-040",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "927e72f963ddc64920ce08c1d7dcdb5f5ae76aebace08adb1c2cd514f4f6c422",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-040",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-041",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "a4a77261691be3619560a10ec78cd4278057a686458cbea95c5b12aa44f5e1e7",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-041",
+    "ranking": [
+      {
+        "source_id": "oecd",
+        "keywords": 2,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "oecd",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-042",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "48bae67e06ba2ebe33642d1656f510493d527c2b3e520adbe92713e14154298f",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-042",
+    "ranking": [
+      {
+        "source_id": "oecd",
+        "keywords": 1,
+        "cosine": null,
+        "rrf": null,
+        "logit": null
+      }
+    ],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "selected",
+    "source_id": "oecd",
+    "reason": null
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-043",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "0150b4de4ea04d1fb8f9cb6ec006ffa62c305f866fa1b8c3d7be8da6fc8959cb",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-043",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-044",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "e7486c1f451f8e73e9d633526dc36160fc8466a8a9ed6ce5303d08476f0bd027",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-044",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-045",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "c9e5f5c40bb49c9a0ab90f3c483b2fd7691032a643af7c5b482be2bc9df99611",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-045",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-046",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "02be4fb8796e230654385dd696725bda11547be644d687083e9ec10222ddf585",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-046",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-047",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "15c292b3846271a48a6275b0162f5c6e788cf13e7fb232d881a58c1a8d2bc2b5",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-047",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-048",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "7a4efa17123c70e50d4b40d8e804155739b2d710c72c6b02c65d8aa933455814",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-048",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-049",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "681b8d9b387bcd030fe3bd105f288d05e53de3e9e14d716e89b3cd2d5448690f",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-049",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-050",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "660d58b596f1feec0afa6f1f91b58d143457432258d591bcc9f52ee15a2ce0e0",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-050",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-051",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "84c223236bbffd86369cc06e2198fe028ac6df027f9e450bd6d8535545da219d",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-051",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-052",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "6eb4fa5a6ff2ac5b541f6a80e13badf20d282b49a9394e32a5a5bc91d16f7604",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-052",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-053",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "9e7ebaa56736053ee8159db66f7b2ed93c169ce53f5037f7c7b4b3bb426d6252",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-053",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-054",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "02457b0f429815fc48466209897eed04e9a449550922e25f5e1f660e38ef1962",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-054",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-055",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "7057521995543415aaa8d0ef39062f853794f7823c26f7aef6d75597b8bad56f",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-055",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-056",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "551fd6b463b7ed539921b7ba2f214aa178746a5a27e2c578b718beeef28b5c6d",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-056",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-057",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "f0baa9eb3056f0ae9c725f684839fd44678054d3e59134dfb0e805a05e4b6c26",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-057",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-058",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "4a84a13e0da93c10f5be697c616ba50286a793f9ed0112cb02a3169f4668f401",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-058",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-059",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "7d04a6dfc7c281605ff26da4c46f34c0c6ec73077cef1328cd41d80216b3ae04",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-059",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-060",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "d792075d4bcbcfe4e6ae8fdb324baf8abd2b17fae4dba1fee62a5978e1b3d1d0",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-060",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-061",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "3549c0d2041294790f6f4e3ffe09c204f3ea62e4a9f8778aba7374638fe26e2d",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-061",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-062",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "3196b141f4b309cb98227109d814a0c3615e11f9f51e0da7dbb9786302b031c1",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-062",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-063",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "563bfcebdc24a396d1111517bdd2437f57cfa83c4071edf6dc2089872477080f",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-063",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "dev-064",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "928a4ab86254cda9835adba9ff078e4de3f77e33d4705500f61d6a07df7a311f",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "dev-064",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "rep-065",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "ebb1dd9c3f5553e3af9a0b9f120d377c8cc39e48527e6f5255ab27cbe76e352b",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "rep-065",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "rep-066",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "e92a323ed90420edcba83db0a32821acb7d0f7179e8fac1cfeb3ecb2539a9ba1",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "rep-066",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "rep-067",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "1e430c84e9effde8389993c0556de44a5fc905feffffd6bee8b4d79762190702",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "rep-067",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "rep-068",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "e969fc00e3e4fd13acad9e941b4f73498d417064cc5a191ba4a8832be685e701",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "rep-068",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "rep-069",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "6f6b672f1e0b8244d4a604a9edcbfc325b452f1bc8b2e9f17d4efcd99774c1a6",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "rep-069",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  },
+  {
+    "version": "box.route.v1",
+    "job_id": "rep-070",
+    "run_id": "lexical-diagnostic",
+    "mode": "A0",
+    "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+    "input_sha256": "387fdcd646a11694bf4d8467facb91422d2bbf3f403f711790bb6e2be67c37cd",
+    "policy_sha256": "31f08901f688a5df214b0757b367ac142b0f41f51d2e44102bdcbaa1d59bddd2",
+    "trace_id": "rep-070",
+    "ranking": [],
+    "ms": {
+      "claim": null,
+      "load": null,
+      "generate": null,
+      "embed": null,
+      "rank": null,
+      "local": null
+    },
+    "status": "abstain",
+    "source_id": null,
+    "reason": "no_signal"
+  }
+]

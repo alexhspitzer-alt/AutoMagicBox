@@ -1,0 +1,21 @@
+{
+  "name": "auto-magic-box",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build --base=./",
+    "test": "node --test",
+    "route": "node scripts/route.mjs",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "ajv": "8.17.1"
+  },
+  "devDependencies": {
+    "vite": "7.3.1"
+  }
+}

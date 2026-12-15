@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122322">
+  <title>Auto Magic Box</title>
+</head>
+<body>
+  <header class="top">
+    <div class="shell brand">
+      <div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <strong>Auto Magic Box</strong>
+      <span class="scope">Local research</span>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <h1>Source routing</h1>
+      <p>See which of 26 research sources best fits your question.</p>
+    </div>
+    <div class="grid">
+      <section class="panel">
+        <h2>Try a question</h2>
+        <form id="route-form">
+          <label for="question">Research question</label>
+          <textarea id="question" rows="4" maxlength="4096" required placeholder="What was the strongest earthquake worldwide on February 27, 2010 UTC?"></textarea>
+          <button class="sample" type="button" id="sample">Use the earthquake example</button>
+          <label for="mode">Routing method</label>
+          <select id="mode"></select>
+          <p id="mode-help" class="muted"></p>
+          <div id="rewrite" hidden>
+            <label id="rewrite-label" for="description">Evidence description</label>
+            <textarea id="description" rows="2" maxlength="300"></textarea>
+            <p id="rewrite-help" class="muted">Paste the executive model’s output for the same question.</p>
+          </div>
+          <button id="submit" class="primary" type="submit">Rank sources</button>
+          <p id="status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="panel">
+        <div class="result-heading">
+          <h2>Routing result</h2>
+          <button id="download" class="secondary" type="button" hidden>Download JSON</button>
+        </div>
+        <p id="summary">The ranking and machine-readable decision will appear here.</p>
+        <ol id="ranking"></ol>
+        <details id="details" hidden>
+          <summary>Decision record</summary>
+          <pre id="record"></pre>
+        </details>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="/src/main.mjs"></script>
+</body>
+</html>

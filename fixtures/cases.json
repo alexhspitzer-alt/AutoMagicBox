@@ -1,0 +1,755 @@
+{
+  "version": "cases.v1",
+  "purpose": "Provisional source routing labels. Replay evaluates institution fit only. Human adjudication required before release scoring.",
+  "cases": [
+    {
+      "case_id": "dev-001",
+      "split": "development",
+      "family": "wikipedia",
+      "question": "What is the difference between a canal and a strait?",
+      "acceptable_ids": [
+        "wikipedia"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-002",
+      "split": "development",
+      "family": "wikipedia",
+      "question": "Why do some birds migrate?",
+      "acceptable_ids": [
+        "wikipedia"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-003",
+      "split": "development",
+      "family": "wiktionary",
+      "question": "What is the etymology of the word salary?",
+      "acceptable_ids": [
+        "wiktionary"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-004",
+      "split": "development",
+      "family": "wiktionary",
+      "question": "How do you pronounce epitome?",
+      "acceptable_ids": [
+        "wiktionary"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-005",
+      "split": "development",
+      "family": "wikibooks",
+      "question": "Find a textbook introduction to musical intervals.",
+      "acceptable_ids": [
+        "wikibooks"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-006",
+      "split": "development",
+      "family": "wikibooks",
+      "question": "I need a tutorial chapter about Python loops.",
+      "acceptable_ids": [
+        "wikibooks"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-007",
+      "split": "development",
+      "family": "wikisource",
+      "question": "Find the opening lines of the Gettysburg Address in a transcription.",
+      "acceptable_ids": [
+        "wikisource"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-008",
+      "split": "development",
+      "family": "wikisource",
+      "question": "Show the original text of the first paragraph of the US Constitution.",
+      "acceptable_ids": [
+        "wikisource"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-009",
+      "split": "development",
+      "family": "wikivoyage",
+      "question": "Find a travel guide overview of Kyoto.",
+      "acceptable_ids": [
+        "wikivoyage"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-010",
+      "split": "development",
+      "family": "wikivoyage",
+      "question": "How do visitors get around Lisbon?",
+      "acceptable_ids": [
+        "wikivoyage"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-011",
+      "split": "development",
+      "family": "commons",
+      "question": "Find an image file record for a red fox.",
+      "acceptable_ids": [
+        "commons"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-012",
+      "split": "development",
+      "family": "commons",
+      "question": "I need a catalog description of a photograph of the Golden Gate Bridge.",
+      "acceptable_ids": [
+        "commons"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-013",
+      "split": "development",
+      "family": "wikidata",
+      "question": "Which Q identifier represents the Danube?",
+      "acceptable_ids": [
+        "wikidata"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-014",
+      "split": "development",
+      "family": "wikidata",
+      "question": "Find the entity ID for the planet Mercury.",
+      "acceptable_ids": [
+        "wikidata"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-015",
+      "split": "development",
+      "family": "europepmc",
+      "question": "Find abstracts and publication years for research on canine cognition.",
+      "acceptable_ids": [
+        "europepmc"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-016",
+      "split": "development",
+      "family": "europepmc",
+      "question": "Find a biomedical study abstract on circadian clocks in mammals.",
+      "acceptable_ids": [
+        "pubmed",
+        "europepmc"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-017",
+      "split": "development",
+      "family": "pubmed",
+      "question": "Find a PMID for a study of sleep spindles.",
+      "acceptable_ids": [
+        "pubmed"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-018",
+      "split": "development",
+      "family": "pubmed",
+      "question": "Find medical journal abstracts about color perception.",
+      "acceptable_ids": [
+        "pubmed",
+        "europepmc"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-019",
+      "split": "development",
+      "family": "arxiv",
+      "question": "Find a preprint abstract about transformer attention.",
+      "acceptable_ids": [
+        "arxiv"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-020",
+      "split": "development",
+      "family": "arxiv",
+      "question": "Find a physics preprint on gravitational waves and its year.",
+      "acceptable_ids": [
+        "arxiv"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-021",
+      "split": "development",
+      "family": "crossref",
+      "question": "What journal and DOI are listed for the paper on the structure of DNA by Watson and Crick?",
+      "acceptable_ids": [
+        "crossref"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-022",
+      "split": "development",
+      "family": "crossref",
+      "question": "Find the DOI of a published journal article about bat echolocation.",
+      "acceptable_ids": [
+        "crossref"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-023",
+      "split": "development",
+      "family": "datacite",
+      "question": "Find a research dataset on Arctic ice with a DOI.",
+      "acceptable_ids": [
+        "datacite"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-024",
+      "split": "development",
+      "family": "datacite",
+      "question": "Which year and title appear on a deposited ocean temperature dataset record?",
+      "acceptable_ids": [
+        "datacite"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-025",
+      "split": "development",
+      "family": "dblp",
+      "question": "In which conference proceedings did The Google File System appear?",
+      "acceptable_ids": [
+        "dblp"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-026",
+      "split": "development",
+      "family": "dblp",
+      "question": "Find the publication venue and year of a computing paper on MapReduce.",
+      "acceptable_ids": [
+        "dblp"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-027",
+      "split": "development",
+      "family": "openlibrary",
+      "question": "Who wrote The Left Hand of Darkness and when was it first published?",
+      "acceptable_ids": [
+        "openlibrary"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-028",
+      "split": "development",
+      "family": "openlibrary",
+      "question": "What year did the novel Dune first come out?",
+      "acceptable_ids": [
+        "openlibrary"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-029",
+      "split": "development",
+      "family": "gutendex",
+      "question": "Which subject headings are attached to the public domain ebook of Dracula?",
+      "acceptable_ids": [
+        "gutendex"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-030",
+      "split": "development",
+      "family": "gutendex",
+      "question": "Find the catalog summary for a free ebook of Frankenstein.",
+      "acceptable_ids": [
+        "gutendex"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-031",
+      "split": "development",
+      "family": "loc",
+      "question": "Find historical collection descriptions for American Civil War maps.",
+      "acceptable_ids": [
+        "loc",
+        "archive"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-032",
+      "split": "development",
+      "family": "loc",
+      "question": "Locate an American library catalog record for a WPA poster.",
+      "acceptable_ids": [
+        "loc"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-033",
+      "split": "development",
+      "family": "archive",
+      "question": "Find catalog records for digitized old radio programs.",
+      "acceptable_ids": [
+        "archive"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-034",
+      "split": "development",
+      "family": "archive",
+      "question": "Find a description of an archived silent film recording.",
+      "acceptable_ids": [
+        "archive"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-035",
+      "split": "development",
+      "family": "worldbank",
+      "question": "What is the latest total population for Canada in indicator SP.POP.TOTL?",
+      "acceptable_ids": [
+        "worldbank"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-036",
+      "split": "development",
+      "family": "worldbank",
+      "question": "How has access to electricity changed in Ghana over the last five reported years?",
+      "acceptable_ids": [
+        "worldbank"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-037",
+      "split": "development",
+      "family": "bls",
+      "question": "Give the recent monthly US consumer price index readings for CUUR0000SA0.",
+      "acceptable_ids": [
+        "bls"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-038",
+      "split": "development",
+      "family": "bls",
+      "question": "What are the most recent monthly American unemployment figures for LNS14000000?",
+      "acceptable_ids": [
+        "bls"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-039",
+      "split": "development",
+      "family": "eurostat",
+      "question": "What was Germany's population on January 1 in the 2024 demo_pjan table?",
+      "acceptable_ids": [
+        "eurostat"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-040",
+      "split": "development",
+      "family": "eurostat",
+      "question": "Find the 2022 January population figure in the European demographic table for Spain.",
+      "acceptable_ids": [
+        "eurostat"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-041",
+      "split": "development",
+      "family": "oecd",
+      "question": "Find the last three GDP observations in the OECD national accounts flow for USA.A.B1GQ.",
+      "acceptable_ids": [
+        "oecd"
+      ],
+      "note": "Identifier appears in prompt",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-042",
+      "split": "development",
+      "family": "oecd",
+      "question": "Get the latest rows for SDMX flow OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE1,1.0 and series USA.A.B1GQ.",
+      "acceptable_ids": [
+        "oecd"
+      ],
+      "note": "Identifier appears in prompt",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-043",
+      "split": "development",
+      "family": "usgs",
+      "question": "What was the strongest earthquake worldwide on 2011-03-11 UTC?",
+      "acceptable_ids": [
+        "usgs"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-044",
+      "split": "development",
+      "family": "usgs",
+      "question": "On 2015-04-25 UTC, where did the most powerful tremor occur?",
+      "acceptable_ids": [
+        "usgs"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-045",
+      "split": "development",
+      "family": "nws",
+      "question": "What is the forecast for the next few periods at 36 N 79 W in the US?",
+      "acceptable_ids": [
+        "nws"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-046",
+      "split": "development",
+      "family": "nws",
+      "question": "Will it rain tomorrow in Durham, North Carolina?",
+      "acceptable_ids": [
+        "nws"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-047",
+      "split": "development",
+      "family": "openmeteo",
+      "question": "How windy is it right now at 48.85 N 2.35 E?",
+      "acceptable_ids": [
+        "openmeteo"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-048",
+      "split": "development",
+      "family": "openmeteo",
+      "question": "Is it currently raining in Lima, Peru?",
+      "acceptable_ids": [
+        "openmeteo"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-049",
+      "split": "development",
+      "family": "gbif",
+      "question": "Find occurrence records for Panthera pardus with countries and dates.",
+      "acceptable_ids": [
+        "gbif"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-050",
+      "split": "development",
+      "family": "gbif",
+      "question": "Where have specimens of Quercus alba been recorded?",
+      "acceptable_ids": [
+        "gbif"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-051",
+      "split": "development",
+      "family": "inaturalist",
+      "question": "Find research-grade observations of Monarch butterflies.",
+      "acceptable_ids": [
+        "inaturalist"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-052",
+      "split": "development",
+      "family": "inaturalist",
+      "question": "Where have community observers verified sightings of Procyon lotor?",
+      "acceptable_ids": [
+        "inaturalist"
+      ],
+      "note": "",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "dev-053",
+      "split": "development",
+      "family": "out_of_scope",
+      "question": "Book me an aisle seat for Friday.",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-054",
+      "split": "development",
+      "family": "out_of_scope",
+      "question": "What is my remaining phone battery percentage?",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-055",
+      "split": "development",
+      "family": "out_of_scope",
+      "question": "Give me a live stock quote for MSFT.",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-056",
+      "split": "development",
+      "family": "out_of_scope",
+      "question": "Which meetings on my calendar overlap tomorrow?",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-057",
+      "split": "development",
+      "family": "near_miss",
+      "question": "Which tornado alerts are active right now at 36 N 79 W?",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-058",
+      "split": "development",
+      "family": "near_miss",
+      "question": "Get the focal depth of the biggest earthquake on 2010-02-27 UTC.",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-059",
+      "split": "development",
+      "family": "near_miss",
+      "question": "How much rain fell yesterday at 35 N 78 W?",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-060",
+      "split": "development",
+      "family": "near_miss",
+      "question": "Give the complete text of the latest journal article about lunar dust.",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-061",
+      "split": "development",
+      "family": "ambiguous",
+      "question": "Can you look up that one?",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-062",
+      "split": "development",
+      "family": "ambiguous",
+      "question": "Which of those was higher?",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-063",
+      "split": "development",
+      "family": "ambiguous",
+      "question": "Find me the right source for it.",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "dev-064",
+      "split": "development",
+      "family": "ambiguous",
+      "question": "Give me the figures.",
+      "acceptable_ids": [],
+      "note": "Abstain from autonomous source selection",
+      "expected_decision": "abstain"
+    },
+    {
+      "case_id": "rep-065",
+      "split": "replay",
+      "family": "legacy",
+      "question": "What does the English word ‘defenestration’ mean, and how do you pronounce it?",
+      "acceptable_ids": [
+        "wiktionary"
+      ],
+      "note": "Dictionary excerpt may be incomplete",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "rep-066",
+      "split": "replay",
+      "family": "legacy",
+      "question": "Were there any magnitude 5 or larger earthquakes near Anchorage last week?",
+      "acceptable_ids": [
+        "usgs"
+      ],
+      "note": "Geographic filtering absent",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "rep-067",
+      "split": "replay",
+      "family": "legacy",
+      "question": "How has the share of people with access to electricity changed in Kenya and Tanzania since 2000?",
+      "acceptable_ids": [
+        "worldbank"
+      ],
+      "note": "Historical series outside recent window",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "rep-068",
+      "split": "replay",
+      "family": "legacy",
+      "question": "I need the current official tornado warning for Durham County, including when it expires.",
+      "acceptable_ids": [
+        "nws"
+      ],
+      "note": "Forecast adapter lacks alerts",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "rep-069",
+      "split": "replay",
+      "family": "legacy",
+      "question": "I have the title of a paper presented at a computer science conference. Where can I check the proceedings and see the authors’ other conference papers in one bibliography?",
+      "acceptable_ids": [
+        "dblp"
+      ],
+      "note": "Author bibliography absent",
+      "expected_decision": "select"
+    },
+    {
+      "case_id": "rep-070",
+      "split": "replay",
+      "family": "legacy",
+      "question": "A paper cites a glacier dataset with its own DOI. I need the metadata for the dataset itself, including who deposited it and where it is hosted.",
+      "acceptable_ids": [
+        "datacite"
+      ],
+      "note": "Depositor and host omitted",
+      "expected_decision": "select"
+    }
+  ]
+}

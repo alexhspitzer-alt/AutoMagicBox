@@ -1,2 +1,61 @@
-# AutoMagicBox
-Local-first executive and specialist routing for research tasks.
+# Auto Magic Box
+
+Auto Magic Box is a local research source router. It compares a question with 26 source profiles, exposes the ranking and exports a validated `box.route.v1` decision. The benchmark measures whether the right source rises to the top before adding fetches or a planning loop.
+
+## Run the browser app
+
+Use Node.js 22.12 or later.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the URL Vite prints. Start with **Keywords on the question** for an offline scoring run. **Embeddings on the question** downloads the pinned encoder on first use. The reranking methods also load the pinned pair scorer. The browser runs both models in a separate worker using WASM. Questions stay in the browser during scoring.
+
+## Run the command-line benchmark
+
+```sh
+npm run route -- --mode B "What was the strongest earthquake worldwide on February 27, 2010 UTC?"
+node scripts/benchmark.mjs --modes A0,B,D,E > routing-results.jsonl
+npm test
+npm run build
+```
+
+The benchmark writes one validated record per case and method to stdout and prints aggregate counts to stderr. It rotates methods across cases. Use `--limit 5` for a smoke test. The Node runner uses the CPU backend and caches model weights locally. The 70 fixtures include 52 development questions, 12 cases where the router should abstain and six historical cases scored for institution fit. The fixtures reproduce the earlier keyword results and support development comparisons. Calibration requires fresh questions.
+
+| Mode | Method |
+|---|---|
+| A0 | Keyword counts on the original question |
+| A | Keyword counts on an executive’s source suggestion |
+| B | Embeddings on the original question |
+| C | Embeddings on an executive’s evidence description |
+| D | Original question with keyword and embedding rank fusion |
+| E | Method D followed by reranking the first four candidates |
+| F | Method C followed by reranking the first four candidates |
+
+Supply the executive text for A, C and F in the browser or via `--description` on the CLI. Mode A reproduces the keyword stage with observation-time tie abstention. B through F return raw rankings and an uncalibrated abstention when their scoring succeeds. A0 and A report a unique keyword match as a diagnostic selection. Every method runs in observation mode.
+
+The starter implements routing and local experiments. Tool execution, the executive loop, and queue integration are specified in the design documents. Source descriptions summarize Laborer Box capabilities. Profiles should be rechecked against each adapter when dispatch is implemented.
+
+## First benchmark
+
+This CPU run used the 52 answerable development questions, with a provisional label set. Raw accuracy counts the first ranked candidate before the abstention policy.
+
+| Method | Top one | Top three | Median warm local time |
+|---|---:|---:|---:|
+| A0 · Keywords | 16/52 | 16/52 | <1 ms |
+| B · Embeddings | 45/52 | 50/52 | 4 ms |
+| D · Keywords and embeddings | 46/52 | 50/52 | 4 ms |
+| E · Add reranking | 47/52 | 50/52 | 29 ms |
+
+Times are for the development machine across all 70 cases, excluding the first run per method. Phone latency and calibrated acceptance still need measurement. The six historical replays were 6/6 with B and D and 5/6 with E. These cases measure institution fit.
+
+## Design and data
+
+- [Semantic routing spec](docs/Specification.md) covers the experiments, quality gates, bridge integration and expansion plan.
+- [Executive design](docs/Executive_Design.md) covers workflow state and the completed-result contract. The semantic routing spec supersedes its earlier forced-choice recommendation.
+- [Routing schema](fixtures/route.schema.json) defines one routing decision. [Result schema](docs/Local_Box_Result_v1.schema.json) defines a completed job.
+- [Catalog](fixtures/catalog.json) and [benchmark manifest](fixtures/experiment.json) pin the input snapshots. [Runtime settings](src/routing.mjs) pin the test model revisions and record the active backend in the policy hash.
+
+Model sources are [Xenova/all-MiniLM-L6-v2](https://huggingface.co/Xenova/all-MiniLM-L6-v2) and [Xenova/ms-marco-MiniLM-L-6-v2](https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2). Model weights download from Hugging Face and are excluded from Git.

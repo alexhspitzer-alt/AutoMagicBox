@@ -1,0 +1,39 @@
+{
+  "version": "router.v1",
+  "catalog_sha256": "079161baba89a3be0813983de7ed3012ce7cd2fcca8469dea19ee4bc13d8ccb4",
+  "cases_sha256": "741ff01c80c707222acd77e10f8854fb9178dafffecf7b0a72d43b160095738c",
+  "modes": {
+    "A0": "keywords(question)",
+    "A": "keywords(legacy_suggestion)",
+    "B": "cosine(question)",
+    "C": "cosine(evidence_description)",
+    "D": "rrf(A0,B)",
+    "E": "rerank(question,D[:4])",
+    "F": "rerank(evidence_description,C[:4])"
+  },
+  "encoder": "Xenova/all-MiniLM-L6-v2",
+  "reranker": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "dimensions": 384,
+  "backend": "wasm",
+  "dtype": "q8",
+  "pooling": "mean",
+  "normalize": true,
+  "model_revisions": null,
+  "executive_model": null,
+  "rrf_k": 10,
+  "rerank_k": 4,
+  "thresholds": null,
+  "auto_dispatch": false,
+  "prompts": {
+    "legacy": "What source would answer this question?",
+    "description": "Describe the evidence needed in one short sentence. Keep scope and constraints. Omit source names."
+  },
+  "caps": {
+    "question_tokens": 128,
+    "profile_tokens": 96,
+    "generation_tokens": 96,
+    "description_chars": 300
+  },
+  "temperature": 0,
+  "lexical_tie_delta": 0.0
+}
