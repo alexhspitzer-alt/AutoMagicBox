@@ -37,7 +37,8 @@ test("validate inputs before dispatch",async()=>{
 test("a proposed conclusion becomes ranked term candidates",async()=>{
   const result=await convert("wikipedia","How popular is tap dancing?","Tap dancing is very popular worldwide.",first);
   assert.equal(result.terms,"popular tap dancing");
-  assert.ok(result.candidates.length>1);
+  const expanded=await convert("wikipedia","How popular is tap dancing?","Tap dancing participation surveys",first);
+  assert.ok(expanded.candidates.length>1);
 });
 for(const finish of [true,false]) test("review selects "+(finish?"finish":"continue"),async()=>{
   const calls=[];
@@ -57,7 +58,7 @@ test("low memory bypasses generation and missing coordinates never dispatch",asy
   for(const low of [true,false]){
     const sent=[];
     await generalResearch("Weather here",{...route,ranking:[{source_id:"nws"}]},async x=>{
-      if(low) assert.fail("unexpected model call");
+      if(low || x.label?.includes("NWS")) assert.fail("unexpected model call");
       return x.action==="score"?first(x):"Try 33,-79";
     },()=>{},low,"",async tool=>{sent.push(tool.id);return [];});
     assert.deepEqual(sent,["wikipedia"]);

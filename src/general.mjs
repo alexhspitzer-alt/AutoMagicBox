@@ -1,4 +1,4 @@
-import { choose, convert, recipes } from "./conversion.mjs";
+import { choose, convert, recipes, needsProposal } from "./conversion.mjs";
 import { sourceGroups, searchSources, InvalidQuery } from "./research-sources.ts";
 import { sha256 } from "./routing.mjs";
 import { valid } from "./research.mjs";
@@ -27,7 +27,7 @@ export async function generalResearch(question, route, ask, report, lowMemory = 
     const tool = tools.get(source);
     if (!tool || (lowMemory && recipes[source] !== "terms")) continue;
     report("Planning a lookup in " + tool.label + "…");
-    const proposal = lowMemory ? "" : await ask({action:"propose", question, plan:focus, label:tool.label});
+    const proposal = lowMemory || !needsProposal(source, question) ? "" : await ask({action:"propose", question, plan:focus, label:tool.label});
     const conversion = await convert(source, question, proposal, ask);
     const query = conversion.terms;
     const attempt = { source, proposal, ...conversion, outcome: "empty" };

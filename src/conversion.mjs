@@ -29,9 +29,14 @@ const indicators = [
 ];
 const series = [["CUUR0000SA0","US consumer price index CPI"],["LNS14000000","US unemployment rate"],["CES0000000001","total nonfarm payroll employment"]];
 const words = s => s.match(/[\p{L}\p{N}]+(?:[-'][\p{L}\p{N}]+)*/gu) ?? [];
-const stop = /^(what|which|how|does|do|did|are|is|was|were|the|a|an|and|or|from|of|for|to|in|on|between|difference|why|when|where|who|very|it|that|this|can|you|me|find|show|tell|look|search|check|use|could|would|should|about|evidence|research|data|information|sources?|unknown|i|we)$/i;
+const stop = /^(what|which|how|does|do|did|are|is|was|were|the|a|an|and|or|from|of|for|to|in|on|between|difference|why|when|where|who|very|it|that|this|can|you|me|find|show|tell|look|search|check|use|could|would|should|about|evidence|research|data|information|sources?|unknown|i|we|with|many|different|also|some|more|may|its|their|by|as|has|have|been|being|would|could|it's)$/i;
 function terms(s) {
-  return [...new Set(words(s).filter(w => !stop.test(w)))].slice(0,6).join(" ");
+  const unique = new Map();
+  for (const w of words(s)) {
+    const key = w.toLowerCase();
+    if (!stop.test(w) && !unique.has(key)) unique.set(key,w);
+  }
+  return [...unique.values()].slice(0,6).join(" ");
 }
 export async function choose(ask, question, choices) {
   if (!choices.length) return null;
@@ -48,15 +53,30 @@ export const recipes = {
   nws:"coordinates", openmeteo:"coordinates", gbif:"scientific name",
 };
 
+// No extra generation for literal inputs or an unresolvable location.
+export function needsProposal(id, question) {
+  switch (recipes[id]) {
+    case "coordinates":
+    case "dates":
+    case "flow": return false;
+    case "indicator":
+    case "dataset": return Boolean(country(question));
+    default: return true;
+  }
+}
+
 export async function convert(id, question, proposal, ask) {
   const recipe = recipes[id];
   const finish = (terms, selection) => ({ recipe, terms: terms ?? "", candidates: selection?.scores ?? [] });
   const context = question + " " + proposal;
   if (recipe === "terms") {
     const base = terms(question);
-    const chunks = proposal.split(/[.,;:!?\n]+|\b(?:and|or)\b/i).map(terms).filter(Boolean);
-    const anchor = base.split(" ").filter(t => chunks.some(c => words(c.toLowerCase()).includes(t.toLowerCase()))).slice(0,3).join(" ");
-    const options = [...new Set([base,...chunks.slice(0,3).map(c => terms(anchor+" "+c))])]
+    // Keep the original topic when a proposal simply restates it as a claim.
+    const chunks = proposal.split(/[.,;:!?\n]+|\b(?:and|or)\b/i).filter(c => !/\b(?:is|was|were|are|has been|have been)\b/i.test(c))
+      .map(terms).filter(Boolean);
+    const anchor = base.split(" ").filter(t => words(proposal.toLowerCase()).includes(t.toLowerCase())).slice(0,3).join(" ");
+    const options = [...new Set([base,...chunks.slice(0,3).map(c => terms(anchor+" "+c))
+      .filter(c => !base || words(c).length <= words(base).length + 2)])]
       .filter(s => s && s.length <= 120);
     const pick = await choose(ask, question, options.map(s => [s,s]));
     return finish(pick?.value, pick);
