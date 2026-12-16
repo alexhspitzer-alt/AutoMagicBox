@@ -1,7 +1,8 @@
 export type Source = { title: string; url: string; excerpt: string };
 export class InvalidQuery extends Error {}
 class HttpError extends Error {
-  constructor(readonly status: number) { super(`HTTP ${status}`); }
+  readonly status: number;
+  constructor(status: number) { super(`HTTP ${status}`); this.status = status; }
 }
 type Tool = { id: string; label: string; hint: string; lookup: (query: string) => Promise<Source[]> };
 // The public APIs have unrelated schemas. Each adapter maps only the fields it reads.
@@ -127,9 +128,9 @@ const tools: Tool[] = [
     return (data.response?.docs ?? []).map((row: RecordData) => item(row.title, 'https://archive.org/details/' + encodeURIComponent(row.identifier), row.date, row.description));
   }),
   { id: 'worldbank', label: 'World Bank country statistics', hint: 'COUNTRY|INDICATOR, e.g. USA|SP.POP.TOTL (population).', async lookup(query) {
-    const [country, indicator] = fields(query, 2);
+    const [country, indicator, year] = fields(query, query.split('|').length === 3 ? 3 : 2);
     const path = `https://api.worldbank.org/v2/country/${encodeURIComponent(country)}/indicator/${encodeURIComponent(indicator)}`;
-    const data = await json(path, { format: 'json', mrv: '5' });
+    const data = await json(path, { format: 'json', ...(year ? { date: year } : { mrv: '5' }) });
     const rows = data[1] ?? [];
     return rows.length ? [item(rows[0].indicator?.value, `https://data.worldbank.org/indicator/${encodeURIComponent(indicator)}?locations=${encodeURIComponent(country)}`, ...rows.slice(0, 5).map((row: RecordData) => `${row.country?.value || country}, ${row.date}: ${row.indicator?.value || indicator} = ${row.value ?? 'missing'}`))] : [];
   } },
@@ -161,7 +162,7 @@ const tools: Tool[] = [
   } },
   { id: 'usgs', label: 'USGS earthquakes', hint: 'START|END|MIN_MAG, dates YYYY-MM-DD, e.g. 2024-01-01|2024-01-31|6.', async lookup(query) {
     const [starttime, endtime, minmagnitude] = fields(query, 3);
-    const data = await json('https://earthquake.usgs.gov/fdsnws/event/1/query', { format: 'geojson', starttime, endtime, minmagnitude, limit: '5', orderby: 'magnitude' });
+    const data = await json('https://earthquake.usgs.gov/fdsnws/event/1/query', { format: 'geojson', starttime, endtime: endtime + 'T23:59:59.999Z', minmagnitude, limit: '5', orderby: 'magnitude' });
     return (data.features ?? []).map(({ properties: row }: RecordData) => item(row.title, row.url, new Date(row.time).toISOString()));
   } },
   { id: 'nws', label: 'NWS US forecasts', hint: 'LAT|LON in decimal degrees for a US location, e.g. 35.99|-78.90.', async lookup(query) {

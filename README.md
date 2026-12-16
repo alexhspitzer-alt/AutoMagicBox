@@ -15,7 +15,11 @@ Open the URL Vite prints. Start with **Keywords on the question** for an offline
 
 ## General questions
 
-For questions beyond the two structured lookups, Qwen2.5 0.5B Instruct generates queries locally. The browser tries the first two ranked adapters and uses Wikipedia as a general fallback. The source adapters come from Magic Laborer Box. The pair scorer ranks candidate passages, then the app displays the highest-ranked excerpt with links to the retrieved records. Low memory skips Qwen and uses terms from the question with keyword-compatible adapters. The first general run downloads about 500 MiB of additional model data, subject to browser cache limits.
+Qwen2.5 0.5B Instruct describes the evidence needed in ordinary language. Mode F embeds that description and reranks the shortlist. Mode E handles an empty or unusable plan. Qwen then proposes a lookup per source. Extractors and the existing MiniLM reranker convert proposals to bounded search phrases or catalog entries. Code builds requests. After a successful lookup with budget left, Qwen reviews the top excerpt. The reranker maps its assessment to continue or finish. At most two ranked sources plus Wikipedia are attempted. The highest ranked excerpt stays visible with source links. Download JSON for the plan, candidate scores, conversions, reviews and evidence.
+
+The first general run downloads about 500 MiB of additional model data. Low memory skips Qwen and uses original question terms. The exact earthquake and DOI paths stay separate. No new model downloads are required for conversion.
+
+Structured coverage is limited. Country names use English browser region names and ISO 3166-1 code pairs. World Bank offers eight indicators with an optional year, Eurostat covers population by year, and BLS accepts explicit IDs or three common series. OECD requires explicit identifiers. Weather needs decimal coordinates and general USGS searches need two ISO dates (minimum magnitude defaults to zero). GBIF binomials are candidate names, without taxonomic verification. Missing inputs skip the source. Scores are uncalibrated. A valid format does not establish that a selected concept or excerpt answers the question.
 
 ## Run the command-line benchmark
 

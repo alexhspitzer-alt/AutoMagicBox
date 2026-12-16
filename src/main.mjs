@@ -71,6 +71,20 @@ function displayResearch(run) {
     link.rel = "noopener noreferrer";
     evidence.append(link);
   }
+  if (run.plan) {
+    const trace = document.createElement("details");
+    const summary = document.createElement("summary");
+    summary.textContent = "Research plan and decisions";
+    trace.append(summary);
+    for (const text of [run.plan, ...run.attempts.flatMap(a => [
+      a.source + " · " + a.proposal, a.review && a.review.text + " → " + a.review.value
+    ])].filter(Boolean)) {
+      const row = document.createElement("p");
+      row.textContent = text;
+      trace.append(row);
+    }
+    evidence.append(trace);
+  }
   for (const attempt of run.attempts) {
     const row = document.createElement("p");
     if (attempt.terms !== undefined) {
@@ -136,7 +150,7 @@ worker.addEventListener("message", async ({ data }) => {
       const report = text => { el("status").textContent = text; };
       const run = parseRequest(activeQuestion)
         ? await research(activeQuestion, record, fetch, report)
-        : await generalResearch(activeQuestion, record, ask, report, el("low-memory").checked);
+        : await generalResearch(activeQuestion, record, ask, report, el("low-memory").checked, data.plan);
       showResult(record);
       displayResearch(run);
     } else {
@@ -171,6 +185,7 @@ form.addEventListener("submit", (event) => {
   el("status").textContent = "Working…";
   worker.postMessage({
     question: el("question").value,
+    planResearch: Boolean(activeQuestion && !parseRequest(activeQuestion) && !el("low-memory").checked),
     mode: activeQuestion ? "E" : mode.value,
     description: el("description").value,
   });
