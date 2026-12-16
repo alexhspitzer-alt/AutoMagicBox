@@ -15,12 +15,19 @@ function searchTerms(question, generated) {
   return [...new Set(shared.length >= 2 ? shared : original)].slice(0, 7).join(" ");
 }
 
-export async function generalResearch(question, route, ask, report) {
+function shortExcerpt(text) {
+  if (text.length <= 380) return text;
+  const prefix = text.slice(0, 380);
+  const end = Math.max(prefix.lastIndexOf(". "), prefix.lastIndexOf("? "), prefix.lastIndexOf("! "));
+  return end >= 80 ? prefix.slice(0, end + 1) : prefix.trimEnd() + "…";
+}
+
+export async function generalResearch(question, route, ask, report, lowMemory = false) {
   const result = {
     version: "box.result.v1", job_id: route.run_id, goal_id: route.trace_id,
     contract: "draft.v1", status: "review", reason: "insufficient_evidence", data: null, evidence: [],
   };
-  const run = { question, route, result, attempts: [], answer: null, snapshot: [] };
+  const run = { question, route, result, lowMemory, attempts: [], answer: null, snapshot: [] };
   const passages = [];
   const seen = new Set();
   const ids = route.ranking.slice(0, 2).map(row => row.source_id);
@@ -31,10 +38,11 @@ export async function generalResearch(question, route, ask, report) {
     const tool = tools.get(source);
     if (!tool) continue;
     const freeText = tool.hint.startsWith("Search") || tool.hint.startsWith("Use search");
+    if (lowMemory && !freeText) continue;
     report("Writing a query for " + tool.label + "…");
     if (freeText && !keywords) {
-      run.generated_query = await ask({ action: "keywords", question });
-      keywords = searchTerms(question, run.generated_query);
+      run.generated_query = lowMemory ? null : await ask({ action: "keywords", question });
+      keywords = searchTerms(question, run.generated_query ?? "") || question.trim().slice(0, 180);
     }
     const query = freeText ? keywords
       : await ask({ action: "fields", question, hint: tool.hint, label: tool.label });
@@ -51,7 +59,7 @@ export async function generalResearch(question, route, ask, report) {
       attempt.outcome = hits.length + " records";
       for (const hit of hits.slice(0, 3)) {
         seen.add(hit.url);
-        passages.push({ source, title: hit.title, url: hit.url, text: hit.excerpt.slice(0, 380) });
+        passages.push({ source, title: hit.title, url: hit.url, text: shortExcerpt(hit.excerpt) });
       }
     } catch (error) {
       attempt.outcome = error instanceof InvalidQuery ? "invalid query" : "lookup failed";
@@ -61,19 +69,19 @@ export async function generalResearch(question, route, ask, report) {
   if (passages.length) {
     report("Ranking passages…");
     const scores = await ask({ action: "score", question, texts: passages.map(p => p.text) });
+    if (scores.length !== passages.length || !scores.every(Number.isFinite)) {
+      throw new Error("Invalid passage scores");
+    }
     run.snapshot = passages.map((p, i) => ({ ...p, score: scores[i] }))
       .sort((a,b) => b.score - a.score).slice(0, 2);
     for (const [i, p] of run.snapshot.entries()) {
       result.evidence.push({ id: "e" + (i+1), source: p.source, record: p.url,
         captured_utc: new Date().toISOString(), snapshot_sha256: await sha256(JSON.stringify(p)) });
     }
-    report("Drafting an answer from the passages…");
-    const answer = await ask({ action: "answer", question, texts: run.snapshot.map(p => p.text) });
-    if (answer && !/^unknown\b/i.test(answer)) {
-      run.answer = answer;
-      Object.assign(result, { status: "ok", reason: null,
-        data: { kind: "draft", text: answer, evidence_ids: result.evidence.map(e => e.id) } });
-    }
+    const best = run.snapshot[0];
+    run.answer = best.text;
+    Object.assign(result, { status: "ok", reason: null,
+      data: { kind: "draft", text: best.text, evidence_ids: ["e1"] } });
   }
   if (!valid(result)) throw new Error("Invalid research record");
   return run;

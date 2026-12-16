@@ -45,7 +45,7 @@ function wiki(id: string, label: string, host: string, namespace = '0'): Tool {
     if (!hits.length) return [];
     const page = await json(base + '/w/api.php', { ...options, pageids: hits.map(hit => hit.pageid).join('|'), prop: 'extracts', exintro: '1', explaintext: '1', exchars: '800', exlimit: '5' });
     const pages: RecordData[] = page.query?.pages ?? [];
-    return hits.map(hit => item(hit.title, base + '/?curid=' + hit.pageid, hit.snippet, pages.find(record => record.pageid === hit.pageid)?.extract));
+    return hits.map(hit => item(hit.title, base + '/?curid=' + hit.pageid, pages.find(record => record.pageid === hit.pageid)?.extract || hit.snippet));
   } };
 }
 

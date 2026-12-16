@@ -17,7 +17,7 @@
   <main class="shell">
     <div class="intro">
       <h1>Research a question</h1>
-      <p>Ask a question and inspect the searches, excerpts and answer.</p>
+      <p>Ask a question to find relevant passages and inspect their sources.</p>
     </div>
     <div class="grid">
       <section class="panel">
@@ -28,6 +28,7 @@
           <button class="sample" type="button" id="sample">Use the earthquake example</button>
           <button class="sample" type="button" id="paper">Use a paper title</button>
           <p class="muted">Search terms go to public sources. General questions use a local Qwen model with a first download of about 500 MiB plus ranking models.</p>
+          <label><input type="checkbox" id="low-memory"> Low memory · Use question keywords and skip Qwen</label>
           <button id="research" class="primary" type="submit">Research question</button>
           <details>
           <summary>Rank sources only</summary>

@@ -51,7 +51,7 @@ function displayResearch(run) {
   el("summary").textContent = run.answer ?? messages[result.reason] ?? "Check the lookup details.";
   const evidence = el("evidence");
   if (Array.isArray(run.snapshot) && result.contract === "draft.v1") {
-    el("summary").textContent = run.answer ? "Draft · " + run.answer : "The search found insufficient evidence.";
+    el("summary").textContent = run.answer ? "Top excerpt · " + run.answer : "The search found insufficient evidence.";
     for (const passage of run.snapshot) {
       const details = document.createElement("details");
       const title = document.createElement("summary");
@@ -62,10 +62,10 @@ function displayResearch(run) {
       evidence.append(details);
     }
   }
-  for (const item of result.evidence) {
+  for (const [index, item] of result.evidence.entries()) {
     const link = document.createElement("a");
     link.href = item.record;
-    link.textContent = "Open " + item.source + " record ↗";
+    link.textContent = "Open " + (run.snapshot?.[index]?.title || item.source) + " ↗";
     link.style.display = "block";
     link.target = "_blank";
     link.rel = "noopener noreferrer";
@@ -136,7 +136,7 @@ worker.addEventListener("message", async ({ data }) => {
       const report = text => { el("status").textContent = text; };
       const run = parseRequest(activeQuestion)
         ? await research(activeQuestion, record, fetch, report)
-        : await generalResearch(activeQuestion, record, ask, report);
+        : await generalResearch(activeQuestion, record, ask, report, el("low-memory").checked);
       showResult(record);
       displayResearch(run);
     } else {
@@ -145,7 +145,7 @@ worker.addEventListener("message", async ({ data }) => {
     el("status").textContent = "Source ranking took " + record.ms.local + " ms";
   } catch (error) {
     el("status").textContent = error.message;
-    el("summary").textContent = "The run failed.";
+    el("summary").textContent = "The run failed. For model loading errors, try low memory.";
   } finally {
     for (const field of form.elements) field.disabled = false;
     activeQuestion = undefined;
